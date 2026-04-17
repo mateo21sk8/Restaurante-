@@ -1,0 +1,53 @@
+.reviews-section {
+  background-color: var(--color-surface);
+  position: relative;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .reviews-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.review-card {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.stars {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.review-text {
+  font-size: 1.05rem;
+  font-style: italic;
+  flex-grow: 1;
+  color: var(--color-text);
+  line-height: 1.8;
+}
+
+.review-author {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--glass-border);
+  padding-top: var(--space-4);
+}
+
+.author-name {
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.review-date {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
