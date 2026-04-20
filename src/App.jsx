@@ -3,6 +3,7 @@ import Hero from './components/Hero';
 import MenuHighlights from './components/MenuHighlights';
 import Gallery from './components/Gallery';
 import Reviews from './components/Reviews';
+import Reservation from './components/Reservation';
 import Footer from './components/Footer';
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
         <MenuHighlights />
         <Gallery />
         <Reviews />
+        <Reservation />
       </main>
       <Footer />
     </>
